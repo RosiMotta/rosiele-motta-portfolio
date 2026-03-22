@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional - Rosiele Motta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="tema-claro"> <header class="barra-navegacao">
+        <nav class="container-menu">
+            <div class="logo">RM</div>
+            <ul class="links-menu">
+                <li><a href="#perfil">Sobre mim</a></li>
+                <li><a href="#carreira">Formação</a></li>
+                <li><a href="#projetos">Portfólio</a></li>
+                <li><a href="#fale-comigo">Contato</a></li>
+                <li><button id="alternador-estilo" title="Trocar Tema">🌓</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        
+        <section id="perfil" class="sessao-cartao">
+            <h2>Sobre mim</h2>
+            <div class="texto-apresentacao">
+                <p>Sou a <strong>Rosiele</strong>, profissional de 26 anos, casada e residente de Araras. Além da minha dedicação ao trabalho, encontro equilíbrio na leitura, acompanhando séries e explorando novos destinos em minhas viagens.</p>
+            </div>
+        </section>
+
+        <section id="carreira" class="sessao-cartao">
+            <h2>Formação & Qualificações</h2>
+            <div class="grid-formacao">
+                <div class="item-formacao">
+                    <h3>Acadêmico</h3>
+                    <p>Graduação em Economia e Pós-graduação em Liderança e Gestão de Pessoas.</p>
+                </div>
+                <div class="item-formacao">
+                    <h3>Habilidades Técnicas</h3>
+                    <p>Domínio avançado em Power BI e Excel. Espanhol avançado e Inglês em desenvolvimento.</p>
+                </div>
+                <div class="item-formacao">
+                    <h3>Experiência</h3>
+                    <p>Carreira iniciada na Nestlé em 2018, evoluindo de aprendiz até a posição atual de Analista Sênior.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="sessao-cartao">
+            <h2>Portfólio</h2>
+            <div class="container-projetos">
+                <article class="projeto-item">
+                    <h3>Logística & Dados</h3>
+                    <p>Desenvolvimento de automações para bases VCU e Reconciliação, focando em eficiência operacional.</p>
+                </article>
+                <article class="projeto-item">
+                    <h3>Educação Financeira</h3>
+                    <p>Criação do Simulador Salário 1.0 para suporte a jovens em escolas públicas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="fale-comigo" class="sessao-cartao">
+            <h2>Contato</h2>
+            <div class="info-contato">
+                <p>📧 rosiele.nsa43@gmail.com | 📱 19 999788272</p>
+            </div>
+            
+            <form id="meu-formulario" class="formulario-estilizado">
+                <div class="campo">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" required>
+                </div>
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" rows="4" required></textarea>
+                </div>
+                <button type="submit" id="botao-enviar">Enviar Dados</button>
+            </form>
+            <div id="notificacao" class="msg-sucesso"></div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Desenvolvido por Rosiele Motta &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
